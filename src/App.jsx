@@ -176,7 +176,8 @@ const languages = [
 
 const technicalSkills = [
   "Full-Stack Development",
-  "QA Testing",
+  "Unit Testing",
+  "E2E Testing",
   "Automation",
   "API Integration",
   "Mobile Development",
